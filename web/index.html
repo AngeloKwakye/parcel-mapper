@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Parcel Mapper</title>
+    <link rel="icon" href="data:," />
+  </head>
+  <body>
+    <aside>
+      <h1>Parcel Mapper</h1>
+      <p>Draw a boundary with the polygon or rectangle tool.</p>
+      <p>Total area: <strong id="area">0.00 acres</strong></p>
+      <button id="save">Save</button>
+      <button id="export">Export GeoJSON</button>
+      <label>Import GeoJSON <input id="import" type="file" accept=".geojson,.json" /></label>
+      <p id="status" role="status"></p>
+    </aside>
+    <div id="map"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
