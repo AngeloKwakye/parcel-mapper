@@ -18,6 +18,8 @@ jobs:
       - run: pip install -r api/requirements.txt && cd api && pytest
       - run: npm ci && npm test && npm run build
         working-directory: web
+        env:
+          VITE_MAPTILER_KEY: ${{ vars.MAPTILER_KEY }}
       - uses: actions/upload-pages-artifact@v3
         with: { path: web/dist }
   deploy:
